@@ -71,3 +71,9 @@
 .title-directory .row-title,.title-directory .toc-row a{white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere}.title-directory .directory-row{min-height:90px}.title-directory .row-date{font-size:13px;color:#6a7c6c}.title-directory .document-actions a{white-space:nowrap}@media(max-width:600px){.title-directory .directory-row{padding:15px 2px;gap:9px}.title-directory .row-title{font-size:16px;line-height:1.6}}
 
 .quick-directory-section{margin:18px 0 28px}.quick-directory-section h3{font-size:19px;margin:0}.quick-course{display:flex;flex-direction:column;gap:4px;padding:13px 6px;border-bottom:1px solid #e0e6da;color:#294538;text-decoration:none}.quick-course:last-child{border-bottom:0}.quick-date{font-size:12px;color:#72806d}.quick-title{font-size:16px;line-height:1.6;white-space:normal;overflow-wrap:anywhere}.quick-course:hover,.quick-course:focus-visible{background:#eff3e9}.quick-course:focus-visible{outline:2px solid #55744e;outline-offset:-2px}#quickDirectory{height:min(45vh,360px);min-height:230px}#directory{height:auto;overflow:visible;border:0;padding:0;background:transparent}#catalogControls{margin-top:22px}
+
+/* 正文随整页滚动，避免在小阅读框内滑动。 */
+#article, .expanded-reader #article { height:auto; min-height:0; max-height:none; overflow:visible; overscroll-behavior:auto; }
+#article .raw-segment { scroll-margin-top:100px; }
+.reading-actions { display:none; }
+@media (max-width:600px) { #article, .expanded-reader #article { height:auto; min-height:0; max-height:none; overflow:visible; } }
